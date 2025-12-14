@@ -1,0 +1,6 @@
+DOG|Buddy|3|Golden Retriever|Large|true|false
+DOG|Max|2|Beagle|Medium|false|true
+CAT|Whiskers|1|Persian|true|false|false
+CAT|Luna|4|Siamese|false|false|false
+BIRD|Tweety|2|Canary|Yellow|false|false
+BIRD|Polly|5|Parrot|Green|true|false
